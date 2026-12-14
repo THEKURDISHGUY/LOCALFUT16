@@ -21,14 +21,6 @@ The goal is to bring back and improve the FUT 16 experience.
 - **More In-Game Improvements:** Additional fixes and polish visible directly in-game.
 - **FUT REBORN:** `https://discord.gg/a2gju3hzx`
 
-## Future Plans
-
-The project will continue expanding with even more polish, features, and ongoing updates:
-
-- Additional content, packs, and game mode refinements.
-- Further improvements and remaining bug fixes.
-- Community-requested updates and quality-of-life enhancements.
-
 ## Join the FUT REBORN Discord Community
 
 Want to follow development, discuss the project, or report bugs?
